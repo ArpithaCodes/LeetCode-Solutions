@@ -11,4 +11,8 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ArpithaCodes/LeetCode-Solutions/tree/master/0001-two-sum) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/ArpithaCodes/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
