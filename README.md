@@ -15,4 +15,5 @@ My daily LeetCode problem-solving journey using Python
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/ArpithaCodes/LeetCode-Solutions/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/ArpithaCodes/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
